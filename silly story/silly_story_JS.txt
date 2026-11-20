@@ -59,9 +59,7 @@ generateBtn.addEventListener("click", generateStory);
 
 function generateStory(newStory = returnRandomStoryString()) {
   if (customName.value !== "Bob")
-  let customerName.value = text.replace("Bob") {
-    const name = customName.value
-then 
+    then customerName.value = text.replace("Bob") {
   }
 
   if (document.getElementById("uk").checked) {
@@ -70,6 +68,6 @@ then
   }
 
   // TODO: replace "" with the correct expression
-  story.textContent = "storyText";
+  story.textContent = "newStory";
   story.style.visibility = "visible";
 }
