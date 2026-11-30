@@ -1,3 +1,12 @@
+<!--
+Name: Zackry Bucknor
+File: bouncing-balls
+Date: 30-11-2026
+Javascript for bouncing color changing balls.
+(INFT1206)
+-->
+
+
 // setup canvas
 
 const canvas = document.querySelector("canvas");
