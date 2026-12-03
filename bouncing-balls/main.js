@@ -35,23 +35,24 @@ class Ball {
     this.velY = velY;
     this.color = color;
     this.size = size;
+  }
 
-  // …
   draw() {
     ctx.beginPath();
     ctx.fillStyle = this.color;
     ctx.arc(this.x, this.y, this.size, 0, 2 * Math.PI);
     ctx.fill();
   }
-  function loop() {
-  ctx.fillStyle = "rgb(0 0 0 / 25%)";
-  ctx.fillRect(0, 0, width, height);
 
-  for (const ball of balls) {
-    ball.draw();
-    ball.update();
-  }
+function loop() {
+ctx.fillStyle = "rgb(0 0 0 / 25%)";
+ctx.fillRect(0, 0, width, height);
 
-  requestAnimationFrame(loop);}
+for (const ball of balls) {
+  ball.draw();
+  ball.update();
+}
+
+requestAnimationFrame(loop);}
 }
 loop();
