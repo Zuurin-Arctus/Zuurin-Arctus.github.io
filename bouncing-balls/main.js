@@ -47,11 +47,11 @@ function loop() {
 ctx.fillStyle = "rgb(0 0 0 / 25%)";
 ctx.fillRect(0, 0, width, height);
 
-for (const ball of balls) {
-  ball.draw();
-  ball.update();
-}
+  for (const ball of balls) {
+    ball.draw();
+    ball.update();
+  }
 
-requestAnimationFrame(loop);}
+  requestAnimationFrame(loop);}
 }
 loop();
