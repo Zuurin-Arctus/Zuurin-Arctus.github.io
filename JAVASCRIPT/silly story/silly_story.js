@@ -8,7 +8,7 @@ Typesetting Challenge
 
 // Complete variable definitions and random functions
 
-const customName = document.getElementById("custom-name");
+const customerName = document.getElementById("custom-name");
 const generateBtn = document.querySelector(".generate");
 const story = document.querySelector(".story");
 
@@ -19,19 +19,19 @@ function randomValueFromArray(array) {
 
 // Raw text strings
 
-const characters[
+const characters = [
 "Willy the Goblin",
 "Big Daddy",
 "Father Christmas"
 ];
 
-const places[
+const places = [
 "the soup kitchen",
 "Disneyland",
 "the White House",
 ];
 
-const events[
+const events = [
 "spontaneously combusted"
 "melted into a puddle on the sidewalk"
 "turned into a slug and slithered away"
@@ -41,7 +41,7 @@ const events[
 // Partial return random string function
 
 
-function returnRandomStoryString{
+function returnRandomStoryString() {
 const randomCharacter = randomValueFromArray(characters)
 const randomPlace = randomValueFromArray(places)
 const randomEvent = randomValueFromArray(events)
@@ -72,6 +72,6 @@ function generateStory() {
     newStory = newStory.replace("94 Fahrenheit", temperature);
   }
 
-  story.textContent = "newStory";
+  story.textContent = newStory;
   story.style.visibility = "visible";
 }
