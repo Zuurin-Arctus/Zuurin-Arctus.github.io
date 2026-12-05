@@ -57,8 +57,10 @@ return storyText;
 
 generateBtn.addEventListener("click", generateStory);
 
-function generateStory(newStory = returnRandomStoryString()) {
-  if (customName.value !== "")
+function generateStory() {
+  let newStory = returnRandomStoryString();
+  
+  if (customName.value !== ""){
     const name = customerName.value;
     newStory = newStory.replace("Bob", name);
   }
