@@ -1,10 +1,10 @@
-<!--
-Name: Zackry Bucknor
-File: silly_story_generator
-Date: 20- 11 - 2026
-Typesetting Challenge
-(INFT1206)
--->
+//<!--
+//Name: Zackry Bucknor
+//File: silly_story_generator
+//Date: 20- 11 - 2026
+//Silly story script
+//(INFT1206)
+//-->
 
 // Complete variable definitions and random functions
 
