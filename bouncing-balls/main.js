@@ -64,6 +64,41 @@ class Ball {
     this.y += this.velY;
   }
 }
+
+// Collision Detection
+collisionDetect() {
+  for (const ball of balls) {
+    if (this !== ball) {
+      const dx = this.x - ball.x;
+      const dy = this.y - ball.y;
+       const distance = Math.sqrt(dx * dx + dy * dy);
+
+      if (distance < this.size + ball.size) {
+        ball.color = this.color = randomRGB();
+        }
+      }
+    }
+  }
+}
+const balls = [];
+
+while (balls.length < 25) {
+  const size = random(10, 20);
+  const ball = new Ball(
+    // ball position always drawn at least one ball width
+    // away from the edge of the canvas, to avoid drawing errors
+    random(0 + size, width - size),
+    random(0 + size, height - size),
+    random(-7, 7),
+    random(-7, 7),
+    randomRGB(),
+    size,
+  );
+
+  balls.push(ball);
+}
+
+// Loop
 function loop() {
 ctx.fillStyle = "rgb(0 0 0 / 25%)";
 ctx.fillRect(0, 0, width, height);
@@ -76,22 +111,3 @@ ctx.fillRect(0, 0, width, height);
 requestAnimationFrame(loop);}
 
 loop();
-
-// Collision Detection
-class Ball {
-  // …
-  collisionDetect() {
-    for (const ball of balls) {
-      if (this !== ball) {
-        const dx = this.x - ball.x;
-        const dy = this.y - ball.y;
-        const distance = Math.sqrt(dx * dx + dy * dy);
-
-        if (distance < this.size + ball.size) {
-          ball.color = this.color = randomRGB();
-        }
-      }
-    }
-  }
-}
-//  
