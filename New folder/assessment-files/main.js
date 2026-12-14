@@ -1,5 +1,11 @@
 // functionality for showing/hiding the comments section
 
+//Name: Zackry Bucknor
+//File: index.html
+//Date: 11 December 2026
+//A wildlife website.
+
+
 const showHideBtn = document.querySelector('.show-hide');
 const commentWrapper = document.querySelector('.comment-wrapper');
 
